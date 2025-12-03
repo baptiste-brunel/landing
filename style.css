@@ -1,0 +1,111 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lato", sans-serif;
+}
+
+/* TITRES EN POLICE SPORTIVE */
+h1, h2, h3 {
+    font-family: "Anton", sans-serif;
+    letter-spacing: 1px;
+}
+
+/* PARAGRAPHES */
+p {
+    font-family: "Lato", sans-serif;
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    height: 450px;
+    background: url('IMG/basketball.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    padding: 12px 28px;
+    background: #FF751F;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #FFD79A;
+    color : black;
+}
+
+/* FEATURES SECTION */
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 20px;
+    background: whitesmoke;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background: #FF751F;
+    width: 300px;
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    margin: 15px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* HOVER EFFECT */
+.feature-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+}
+
+.feature-card img {
+    width: 160px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+.feature-card h3 {
+    font-size: 22px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    font-size: 16px;
+    color: whitesmoke;
+    border-radius: 10px;
+}
